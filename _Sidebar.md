@@ -7,6 +7,7 @@
 - [26-Collection文档集合](26-Collection文档集合)
 - [27-JSON自动建表](27-JSON自动建表)
 - [29-MySQL支持](29-MySQL支持)
+- [30-MongoDB支持](30-MongoDB支持)
 
 **查询**
 - [02-查询构造器与条件](02-查询构造器与条件)
